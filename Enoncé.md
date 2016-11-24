@@ -3,8 +3,8 @@
   1. Conserver l'ordre (poids) des nœuds en largeur
 
 # Déroulement de l'algorithme
-1. On commence avec un [arbre](#structures-de-données##larbre)arbre ayant un caractère inconnu
-2. On lit le 1er caractère et on le place au somment de l'arbre, **on incrémente son poids**
+1. On commence avec un [[arbre|structures-de-données#larbre]] ayant un caractère inconnu.
+2. On lit le 1er caractère et on le place au somment de l'arbre, **on incrémente son poids**.
 3. On lit le prochain caractère, s'il est déjà dans l'arbre on **[rééquilibre](#le-rééquilibrage)** celui-ci.
 
 # Le rééquilibrage
