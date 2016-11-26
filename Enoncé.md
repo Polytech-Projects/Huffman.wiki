@@ -8,7 +8,7 @@
 3. On lit le prochain caractère, s'il est déjà dans l'arbre on **[rééquilibre](#le-rééquilibrage)** celui-ci.
 
 # Le rééquilibrage
-**Il a lieu si** la somme total des poids des éléments d'une "ligne" être plus grande que l'ordre de Gallager du parent.
+**Il a lieu si** la somme des poids des éléments d'une "ligne" est plus grande que l'ordre de Gallager du parent.
 
 L'équilibrage consiste à effectuer les étapes suivantes:
 
