@@ -11,5 +11,6 @@ typedef struct noeud {
   struct noeud * prec;
   struct noeud * suiv;
   char val;
+  int ord_gal;
 }
 ```
