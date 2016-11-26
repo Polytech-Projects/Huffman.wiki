@@ -1,6 +1,6 @@
 # Huffman adaptatif - Objectif
-1. Contruire l'arbre de Huffman/Gallaga à la volée
-  1. Conserver l'ordre (poids) des nœuds en largeur
+1. Contruire l'arbre de Huffman à la volée
+  1. Conserver l'ordre Gallager des nœuds en largeur
 
 # Déroulement de l'algorithme
 1. On commence avec un [[arbre|structures-de-données#larbre]] ayant un caractère inconnu.
@@ -8,6 +8,8 @@
 3. On lit le prochain caractère, s'il est déjà dans l'arbre on **[rééquilibre](#le-rééquilibrage)** celui-ci.
 
 # Le rééquilibrage
+**Il a lieu si** la somme total des poids des éléments d'une "ligne" être plus grande que l'ordre de Gallager du parent.
+
 L'équilibrage consiste à effectuer les étapes suivantes:
 
 1. Echanger le noeud concerné avec le premier du même poids.
