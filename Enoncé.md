@@ -1,20 +1,32 @@
 # Huffman adaptatif - Objectif
 1. Contruire l'arbre de Huffman à la volée
-  1. Conserver l'ordre Gallager des nœuds en largeur
+  1. Conserver l'ordre Gallager
+
+# Arbre de Huffman
+Un arbre de codage Huffman est un arbre de Huffman si et seulement si on peut y définir un ordre (dit ordre de Gallager) sur les nœuds:
+* Les nœuds sont numérotés `u1,...,u2k+1` et:
+  * Les poids des `ui` sont décroissants
+  * `u2i` et `u2i+1` sont frères pour tout `i` appartenant à `{1...k}`
 
 # Déroulement de l'algorithme
-1. On commence avec un [[arbre|structures-de-données#larbre]] ayant un caractère inconnu.
-2. On lit le 1er caractère et on le place au somment de l'arbre, **on incrémente son poids**.
-3. On lit le prochain caractère, s'il est déjà dans l'arbre on **[rééquilibre](#le-rééquilibrage)** celui-ci.
+1. On crée un caractère virtuel "caractère inconnu"
+2. On initialise l'[[arbre|structures-de-données#larbre]] avec une unique feuille portant le caractère inconnu et un poids 0
+3. Pour chaque caractère `c` lu:
+  * Si `c` est dans l'arbre:
+    * Écrire le code de `c`
+    * Incrémenter le poids de `c` dans l'arbre et mettre à jour l'arbre (doit rester un arbre de Huffmann, cf. [rééquilibrage](#le-rééquilibrage))
+  * Si `c` n'est pas dans l'arbre:
+    * Écrire le code du "caractère inconnu" suivi du code ASCII du caractère (eg. 010a)
+    * Remplacer le "caractère inconnu" par un nœud dont le fils gauche est la feuille `c` (poids 1) et le fils droit le droit le "caractère inconnu" (poids 0) et mettre l'arbre à jour.
 
 # Le rééquilibrage
-**Il a lieu si** la somme des poids des éléments d'une "ligne" est plus grande que l'ordre de Gallager du parent.
+Soit `Tn` un arbre de Huffman au rang `n` et `u1,...,u2K-1` un ordre de Gallager sur ses nœuds.
 
-L'équilibrage consiste à effectuer les étapes suivantes:
-
-1. Echanger le noeud concerné avec le premier du même poids.
-2. Incrémenter son poids une fois l'échange terminé.
-3. Repartir de l'étape 1. pour le parent jusqu'à ce que ce soit terminé (le poids du noeud concerné est inférieur à celui de son voisin/parent).
+On suppose que la lettre courante `x` est présente dans l'arbre et que le nœud correspondant est `u`. Répéter tant que `u` n'est pas la racine (de quoi, de l'arbre ? Doit forcément tout remonter ?):
+* Soit `b` le premier nœud classé avec le poids de `u`
+* Échanger les pères de `u` et `b` dans l'ordre de Gallager
+* Incrémenter le poids de `u` (poids = nombre d'occurrences)
+* faire `u <- père(u)`
 
 ![partie-1](http://image.noelshack.com/fichiers/2016/47/1479924292-15146660-10210023780407726-661211985-o.jpg)
 ![partie-2](http://pic.hugodg.fr/Office%20Lens%2020161126-194902.jpg)
