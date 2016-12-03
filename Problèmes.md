@@ -1,5 +1,8 @@
-# Détection de la fin de ficher
+# Détection de la fin de ficher - (résolu)
 Sachant qu'il est impossible d'utiliser le caractère EOF car celui-ci peut se retrouver coder par accident par l'algorithme, il faut trouver un moyen de détecter la fin de fichier autrement.
+
+## Solution
+La bibliothèque standard du C sur les entrées/sorties `stdio.h` a une fonction `fgets` qui permet de lire un certains nombre de caractères et ce jusqu'à la fin d'un fichier.
 
 # Écriture bit à bit
 Il est impossible d'écrire bit à bit sur un support mémoire, il faut donc trouver le moyen d'écrire bit à bit à l'aide d'un octet.
