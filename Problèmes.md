@@ -22,5 +22,6 @@ Comment représenter un caractère inconnu vue que tous ceux de la table ASCII s
 ### Solutions possibles
 * Ajouter un booleen pour le type feuille qui permettrait de savoir si son caractère est inconnu ou non.
 * Ne pas stocker les caractères dans un `char` mais dans un autre type (`short`?) qui permettrait d'avoir plus de valeurs et ainsi en définir une comme caractère NULL.
+* Avoir la feuille qui vaut NULL (gérer le cas de la racine à part)
 
 Problème de ces 2 solutions, la mémoire demandée par le programme va augmenter.
