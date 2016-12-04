@@ -10,3 +10,17 @@ Il est impossible d'écrire bit à bit sur un support mémoire, il faut donc tro
 **Solution possible**: utiliser un `unsigned char` qui fait office de buffer et un compteur. "Remplir" le `unsigned char` jusqu'à ce que le compteur atteigne 8, puis écrire le caractère dans le fichier et recommencer l'opération en ayant réinitialisé le compteur.
 
 Se pose aussi la question: que faire si les derniers bits à écrire ne remplissent pas un octet ? (faire un bourrage ? mais comment faire en sorte que la fin de fichier soit toujours détectable ?)
+
+# Caractère NULL
+
+## Lecture du buffer
+Lors de la lecture du fichier, un buffer est utilisé. Le problème est que la présence de caractère NULL de la table ASCII peuvent causer des 'sauts' de caractères dans la lecture du buffer (celui-ci étant utilisé dans la condition d'arrêt de lecture du buffer).
+
+## Représentation caractère inconnu dans une feuille
+Comment représenter un caractère inconnu vue que tous ceux de la table ASCII seront peut être lu dans le fichier ?
+
+### Solutions possibles
+* Ajouter un booleen pour le type feuille qui permettrait de savoir si son caractère est inconnu ou non.
+* Ne pas stocker les caractères dans un `char` mais dans un autre type (`short`?) qui permettrait d'avoir plus de valeurs et ainsi en définir une comme caractère NULL.
+
+Problème de ces 2 solutions, la mémoire demandée par le programme va augmenter.
