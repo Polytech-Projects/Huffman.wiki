@@ -30,3 +30,7 @@ Comment représenter un caractère inconnu vue que tous ceux de la table ASCII s
 * Avoir la feuille qui vaut null (gérer le cas de la racine à part)
 
 Problème des 2 premières solutions, la mémoire demandée par le programme va augmenter.
+
+# Lecture du fichier compressé
+
+Comment s'y prendre pour lire le fichier compressé ?
