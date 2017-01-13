@@ -10,7 +10,7 @@ Un arbre de codage Huffman est un arbre de Huffman si et seulement si on peut y 
 
 # Déroulement de l'algorithme
 1. On crée un caractère virtuel "caractère inconnu"
-2. On initialise l' [[arbre|structures-de-données#larbre]] avec une unique feuille portant le caractère inconnu et un poids 0
+2. On initialise l' [[arbre|rapport-1#structure-de-larbre-liste-doublement-chain%C3%A9e]] avec une unique feuille portant le caractère inconnu et un poids 0
 3. Pour chaque caractère `c` lu:
   * Si `c` est dans l'arbre:
     * Écrire le code de `c`
