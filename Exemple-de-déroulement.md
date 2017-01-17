@@ -1,0 +1,6 @@
+![Hoffmann 1](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101307.jpg)
+![Hoffmann 2](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101408.jpg)
+![Hoffmann 3](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101442.jpg)
+![Hoffmann 4](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101527.jpg)
+![Hoffmann 5](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101625.jpg)
+![Hoffmann 6](http://pic.hugodg.fr/exemple_hoffmann/Office%20Lens%2020170117-101659.jpg)
