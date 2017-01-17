@@ -1,4 +1,4 @@
-**Rédaction en cours**
+**[Exemple de déroulement](https://github.com/Polytech-Projects/Huffman/wiki/Exemple-de-d%C3%A9roulement)**
 
 # Changements
 ## Tableau d'ordre de Gallager
