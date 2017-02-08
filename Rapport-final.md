@@ -13,13 +13,39 @@ Il y a aussi la gestion du tampon qui nous posé quelques soucis (particulièrem
 
 Enfin, le débogage de l'algorithme s'avère compliqué. Nous avons simplement débogué à l'aide de `printf` dans les fonctions et aussi à la fin en comparant le résultat obtenu à l'un de nos exemples.
 
+Contrôler la saisie utilisateur se révèle être aussi une tâche complexe.
+
 # Points forts du projet
 * Possibilité de (dé)compresser une liste de fichiers passé en paramètre (le programme fera la bonne opération par rapport à l'extension du fichier)
 * Possibilité de compresser un mot saisie dans le terminal et de l'enregistrer ou simplement l'afficher
 * Affichage du temps de la compression et de son taux
 
 # Tests effectués
-Le premier test s'est fait avec un simple fichier contenant le mot 'mississipi' pour le comparer à notre exemple réalisé à la main et ainsi s'assurer de la validité du projet.
+Le premier test s'est fait avec un simple fichier contenant le mot 'miss' puis 'mississipi' pour le comparer à notre exemple réalisé à la main et ainsi s'assurer de la validité du projet.
+
+Ensuite nous avons effectué le test sur un fichier texte long et regardé si la décompression était identique à l'original.
+
+***
+
+Enfin, quatre tests sur divers type de fichiers ont été effectués pour avoir un aperçu des performances du programme.
+
+* Un fichier **.WAV**
+  * Taux compression: 3.614%
+  * Vitesse: infini
+* **.TIFF** (image)
+  * Taux compression: 40.965%
+  * Vitesse: 2188 ko/s
+* **.TXT**
+  * Taux compression: 35.747%
+  * Vitesse: infini
+* **.EXE**
+  * Taux compression: 18.687%
+  * Vitesse: infini
+
+Une vitesse infini est en fait un temps d’exécution non mesurable (trop court). Il faudrait changer la méthode d'acquisition du temps.
+
+***
+
 
 # Ce que ça nous a apporté
 
