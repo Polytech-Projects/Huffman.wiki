@@ -29,16 +29,18 @@ Ensuite nous avons effectué le test sur un fichier texte long et regardé si la
 
 Enfin, quatre tests sur divers type de fichiers ont été effectués pour avoir un aperçu des performances du programme.
 
-* Un fichier **.WAV**
+Ces fichiers sont issu du site [http://compression.ca/act/act-files.html](http://compression.ca/act/act-files.html).
+
+* Un fichier **.WAV** [Every star](http://compression.ca/act/files/act2-every.zip)
   * Taux compression: 3.614%
   * Vitesse: infini
-* **.TIFF** (image)
+* **.TIFF** (image) [Frymire](http://links.uwaterloo.ca/Repository/TIF/frymire.tif)
   * Taux compression: 40.965%
   * Vitesse: 2188 ko/s
-* **.TXT**
+* **.TXT** [1995 CIA World Fact Book](http://www.gutenberg.org/files/571/old/world95.zip)
   * Taux compression: 35.747%
   * Vitesse: infini
-* **.EXE**
+* **.EXE** [NetScape navigator](http://compression.ca/act/files/act2-netscape406.zip)
   * Taux compression: 18.687%
   * Vitesse: infini
 
