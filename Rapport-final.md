@@ -1,4 +1,3 @@
-**EN COURS DE REDACTION**
 
 **[Lien du diapo](https://onedrive.live.com/view.aspx?resid=16F06F4179F410AF!159142&ithint=file%2cpptx&app=PowerPoint&authkey=!AJT3FX35zF1m5uY)**
 # Bilan de l'avancement
